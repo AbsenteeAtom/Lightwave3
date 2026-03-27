@@ -43,7 +43,7 @@ Copy `lightwave3.py` into your project. No package installation required.
 Or install directly from this repo:
 
 ```bash
-pip install git+https://github.com/AbsenteeAtom/lightwave3.git
+pip install git+https://github.com/AbsenteeAtom/Lightwave3.git
 ```
 
 ## Usage

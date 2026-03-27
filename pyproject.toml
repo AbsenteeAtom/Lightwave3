@@ -23,6 +23,6 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/AbsenteeAtom/lightwave3"
-"Bug Tracker" = "https://github.com/AbsenteeAtom/lightwave3/issues"
+Repository = "https://github.com/AbsenteeAtom/Lightwave3"
+"Bug Tracker" = "https://github.com/AbsenteeAtom/Lightwave3/issues"
 "Original library" = "https://github.com/GeoffAtHome/lightwave2"
